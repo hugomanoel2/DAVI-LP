@@ -1,0 +1,11 @@
+# Imagem da seção automática de Raio-X
+
+Imagem criada com a ferramenta integrada image_gen para representar, de forma conceitual, as camadas estratégicas de uma empresa. O movimento é feito no site; não há vídeo pesado ou controle por mouse.
+
+Arquivo de uso: `dist/assets/business-layers.webp`, 1672 × 941 px, 111.710 bytes. Conversão de PNG para WebP, com o conteúdo visual preservado.
+
+Original: `C:/Users/hugon/.codex/generated_images/01a15e7f-28c1-7a01-a22a-449e2b16dea2/exec-bac6568c-a6e0-48fd-b958-1ed0db83d4d9.png`.
+
+## Prompt final
+
+Use case: ads-marketing. Asset type: a cinematic full-width website background for a strategic business diagnostic called Raio-X. Create an exceptionally refined high-resolution editorial product photograph / physically convincing advertising render: a matte black strategic planning dossier lies in the lower center on a black tabletop, with exactly five thin sheets of lightly smoked transparent glass suspended just above it in an elegant exploded stack, each sheet slightly offset to reveal its edges. Fine etched business relationship paths and tiny connection points run across the sheets and align through the stack. A restrained warm-orange #F1661F light passes through the material and illuminates the etched paths, revealing layers of an organization beneath its surface. The composition feels like a tangible premium strategic document, with precise craftsmanship, sharp glass edges, realistic refraction, soft contact shadows and textured black paper. A three-quarter elevated camera angle; the stack spans the lower half of the very wide landscape frame and is centered, with the upper 40 percent left nearly empty black for live website typography. Dark seamless studio background near #11110F, with restrained cinematic orange rim lighting and cream-white specular highlights; all edges fade naturally into near-black. No text, no letters, no numbers, no logos, no interface, no dashboard, no charts claiming real data. No medical imagery, no bones, no body, no robotic hands, no people, no blue or green light, no generic neon sci-fi holograms, no floating app icons, no excessive glow. The visual should communicate revealing the hidden strategic layers of a business. Horizontal 16:9, very crisp large-image quality, elegant and believable.

@@ -1,0 +1,13 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.join(__dirname,'dist');
+const html = fs.readFileSync(path.join(root,'index.html'),'utf8');
+const css = fs.readFileSync(path.join(root,'fonts.css'),'utf8');
+const refs = [...html.matchAll(/(?:src|href)="(\/[^"#?]+)(?:\?[^"#]*)?"/g), ...css.matchAll(/url\((\/[^)]+)\)/g)].map(m=>m[1]);
+const missing = refs.filter(ref=>!fs.existsSync(path.join(root,ref)));
+if (missing.length) throw new Error('Missing local files: '+missing.join(', '));
+const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+const anchors = [...html.matchAll(/href="#([^"]+)"/g)].map(m=>m[1]);
+const broken = anchors.filter(id=>!ids.includes(id));
+if (broken.length) throw new Error('Missing anchors: '+broken.join(', '));
+console.log(`${refs.length} local references and ${anchors.length} anchor links are valid.`);

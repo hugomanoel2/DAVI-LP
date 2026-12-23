@@ -1,0 +1,52 @@
+/* Keep the brand strip on the same dark canvas as the surrounding sections. */
+.brands{background:var(--ink);padding-bottom:38px;border-bottom:0}
+.brands>p{color:#aaa69a}.brands-track img{opacity:.72}
+/* A tighter editorial rhythm across the page, with room around each visual. */
+.section{padding-block:96px}.offer.section{padding-top:88px;padding-bottom:72px}.story.section{padding-block:86px}.questions-section.section{padding-block:86px}.process.section{padding-block:76px 88px}.fit.section,.faq.section{padding-block:88px}.closing.section{padding-block:88px 96px}
+.brands{padding-top:40px}.deliverables-layout{padding-top:65px}.delivery-suite{margin-top:40px}.process-timeline{margin-top:52px}.ai-section{min-height:700px}.ai-copy{padding-top:72px}.diagnostic-loop{min-height:800px}.diagnostic-heading{padding-top:68px}
+@media(max-width:1150px){.section{padding-block:80px}.offer.section{padding-block:76px 64px}.story.section,.questions-section.section{padding-block:76px}.process.section,.fit.section,.faq.section{padding-block:76px}.closing.section{padding-block:80px 88px}.ai-section{min-height:660px}.ai-copy{padding-top:65px}.diagnostic-loop{min-height:760px}.diagnostic-heading{padding-top:62px}}
+@media(max-width:900px){.section{padding-block:70px}.offer.section{padding-block:68px 60px}.story.section,.questions-section.section,.process.section,.fit.section,.faq.section{padding-block:68px}.closing.section{padding-block:72px 80px}.ai-section{min-height:610px}.ai-copy{padding-top:58px}.diagnostic-loop{min-height:720px}.diagnostic-heading{padding-top:56px}}
+@media(max-width:640px){
+  html{scroll-padding-top:24px}
+  .section,.offer.section,.story.section,.questions-section.section,.process.section,.fit.section,.faq.section{padding-block:56px}.closing.section{padding-block:62px 66px}.brands{padding-top:28px}.brands>p{max-width:310px;margin-inline:auto}
+  .brands{padding-bottom:28px}
+  /* The face occupies its own clear area, above the copy on the lower image. */
+  .hero{height:auto;min-height:0;max-height:none;padding:0}
+  .hero-inner{height:auto;min-height:0;padding-top:450px;padding-bottom:38px;display:block}
+  .hero-copy{width:100%;padding:0;margin:0 auto;text-align:center;max-width:380px}
+  .hero h1{font-size:clamp(49px,12.8vw,65px);line-height:1.04;letter-spacing:-.06em;text-align:center}
+  .hero h1 em{line-height:1.12}.hero-line{white-space:nowrap}
+  .hero-description{font-size:1rem;line-height:1.75;max-width:335px;margin:18px auto 0;text-align:center}
+  .hero .button{margin-top:25px}
+  .hero-photo{top:68px;bottom:auto;left:0;right:0;width:100%;height:590px;opacity:1;mask-image:linear-gradient(180deg,transparent,#000 7%,#000 85%,transparent)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 27%;filter:saturate(.78) brightness(.98)}
+  .hero-photo:after{background:linear-gradient(180deg,#11110f08,transparent 32%,#11110f25 51%,#11110fd9 77%,#11110f 99%)}
+  .hero-light{top:125px;right:-125px;opacity:.35;width:540px;height:540px}.hero-type{font-size:112px;bottom:2px;opacity:.4}
+  .credentials{padding-block:27px;text-align:center}.credential>span{margin-inline:auto}.credential strong{text-align:center}
+  /* Consistent center alignment for section introductions and all sales CTAs. */
+  main :is(h1,h2,h3,h4,.eyebrow,.sub-label,.week,.delivery-format){text-align:center}
+  main :is(.eyebrow,.sub-label){margin-left:auto;margin-right:auto}
+  main a.button{display:flex;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;justify-content:center;text-align:center}
+  .offer-intro{align-items:center;text-align:center;margin-top:28px;padding-block:24px;gap:23px}
+  .deliverables-layout{padding-top:32px;gap:12px}.sub-label{max-width:300px}.deliverable-panel{min-height:140px}
+  .plan-visual{height:420px}.delivery-suite{margin-top:22px}.delivery-suite-heading{align-items:center;justify-content:center;gap:14px}.delivery-suite-heading h3{width:100%}.delivery-format{display:block}
+  .story{gap:28px}.story .eyebrow{width:100%}.story h2{width:100%;margin-top:-10px}.story-visual{margin-top:0}.story .button{align-self:center;justify-self:center;margin-top:0}.story blockquote{text-align:center;border-left:0;border-top:1px solid #F1661F60;padding:23px 0 0;width:100%}
+  .questions-heading,.fit-heading,.faq-heading{text-align:center}
+  .questions-heading>p:not(.eyebrow),.fit-heading-note,.faq-heading>p:not(.eyebrow){margin-left:auto;margin-right:auto;text-align:center}
+  .questions-heading .eyebrow,.fit-heading .eyebrow,.faq-heading .eyebrow{max-width:300px}.question-lines{margin-top:28px}
+  .fit-copy{margin-top:28px}.fit-copy>.button{margin-top:24px}.faq-list{margin-top:28px}.faq-heading>.button{margin-top:24px}
+  /* Keep the complete handshake centered beneath the live text. */
+  .ai-section{min-height:600px}.ai-copy{padding-top:56px}.ai-copy h2{font-size:38px}.ai-copy>p:last-child{max-width:310px;margin-top:18px}
+  .ai-art{inset:190px -20% 0}.ai-art img{object-fit:contain;object-position:center;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 86%,transparent)}
+  /* Five dimensions stay in one row; wide text remains readable on narrow phones. */
+  .diagnostic-loop{min-height:690px}.diagnostic-heading{padding-top:56px}.diagnostic-heading .eyebrow{max-width:290px}.diagnostic-heading>p:last-child{margin-top:18px}
+  .diagnostic-cinema{top:205px}.diagnostic-bottom.wrap{width:calc(100% - 16px);bottom:18px}
+  .diagnostic-layers{flex-wrap:nowrap;justify-content:space-between;gap:4px;max-width:none;overflow-x:auto;scrollbar-width:none;padding:2px 0 3px}
+  .diagnostic-layers::-webkit-scrollbar{display:none}.diagnostic-layers>span{flex:0 0 auto;white-space:nowrap;font-size:.75rem;letter-spacing:-.025em;padding-top:11px;text-align:center}
+  .diagnostic-progress{margin-top:19px}.process-timeline{margin-top:34px}.process-grid article{padding-bottom:33px}.closing .eyebrow{max-width:290px}.closing-inner>p:not(.eyebrow){margin-top:18px}.closing .button{margin-top:25px}
+}
+@media(max-width:360px){
+  .hero-inner{padding-top:430px;padding-bottom:34px}.hero h1{font-size:48px}.hero-photo{height:565px;top:68px}.hero-photo img{object-position:50% 27%}.hero-description{font-size:1rem;max-width:290px;line-height:1.75}
+  .ai-section{min-height:600px}.ai-copy h2{font-size:34px}.ai-copy>p:last-child{max-width:275px}.ai-art{top:190px}
+  .diagnostic-loop{min-height:720px}.diagnostic-cinema{top:230px}.diagnostic-heading h2{font-size:36px}.diagnostic-heading>p:last-child{max-width:275px}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "davi-leao-raiox",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.cjs",
+    "build": "node check-assets.cjs",
+    "check": "node check-assets.cjs"
+  },
+  "engines": { "node": ">=22" }
+}
