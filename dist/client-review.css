@@ -1,0 +1,44 @@
+/* Client review: company branding and fully opaque calls to action. */
+.opening-logo{display:block;width:clamp(190px,28vw,340px);height:auto;object-fit:contain}
+.zyon-wordmark{width:132px;flex-shrink:0;line-height:0}
+.zyon-wordmark img{display:block;width:100%;height:auto;object-fit:contain}
+.footer-top .zyon-wordmark{width:132px;font-size:0}
+.button,.button-dark{background-color:#F1661F;background-image:linear-gradient(115deg,#fb9658 0%,#F1661F 48%,#df5212 100%);color:#19120d;opacity:1;backdrop-filter:none}
+.button:before{z-index:0;pointer-events:none}.button>span{position:relative;z-index:1}
+.js .button[data-reveal],.js .button.hero-enter{opacity:1;transform:none}
+.loaded .button.hero-enter{animation:none}
+/* Fade the actual photograph on both axes, so its lower edge never shows. */
+.hero-photo{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 20%,#000 91%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 20%,#000 91%,transparent)}
+.hero-photo img{mask-image:linear-gradient(180deg,#000 0%,#000 56%,#000b3 72%,transparent 96%);-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 56%,#000b3 72%,transparent 96%)}
+.hero-photo:after{background:linear-gradient(90deg,#11110f 0%,#11110f75 15%,transparent 43%),linear-gradient(0deg,#11110f 0%,#11110fe8 11%,#11110f55 30%,transparent 57%)}
+/* Text, scene and dimensions occupy separate rows, instead of overlapping. */
+.diagnostic-loop{display:flex;flex-direction:column;min-height:0;padding:68px 0 46px;background:var(--ink);isolation:isolate}
+.diagnostic-heading{order:0;padding-top:0}
+.diagnostic-heading>p:last-child{margin-top:24px}
+.diagnostic-cinema{order:1;position:relative;inset:auto;width:min(1200px,100%);height:450px;margin:18px auto 34px;z-index:0;overflow:hidden}
+.diagnostic-cinema img{object-fit:cover;object-position:center 70%;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 78%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 12%,#000 78%,transparent)}
+.diagnostic-cinema:after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--ink),transparent 12%,transparent 88%,var(--ink))}
+.diagnostic-light{z-index:2}
+.diagnostic-loop:before,.diagnostic-loop:after{display:none}
+.diagnostic-bottom.wrap{order:2;position:relative;inset:auto;padding:0;margin-inline:auto}
+.diagnostic-layers{margin:0 auto;max-width:900px}
+.diagnostic-scroll{position:absolute;left:4%;top:14%;height:70%;width:1px;z-index:3;background:#ffffff1c;overflow:visible}
+.diagnostic-scroll>span{display:block;width:100%;height:100%;background:#F1661F;box-shadow:0 0 14px #F1661F88;transform:scaleY(var(--diagnostic-scroll,0));transform-origin:top}
+.diagnostic-scroll>span:after{content:'';position:absolute;left:50%;bottom:0;width:5px;height:5px;border-radius:50%;transform:translate(-50%,50%);background:#ffa26a;box-shadow:0 0 13px #F1661F}
+@media(max-width:900px){.diagnostic-loop{padding-top:58px}.diagnostic-cinema{height:390px;margin-bottom:30px}}
+@media(max-width:640px){
+  .zyon-wordmark{width:104px}.footer-top .zyon-wordmark{width:116px;flex-basis:auto}
+  .opening-logo{width:clamp(190px,60vw,260px)}
+  .hero-photo{mask-image:linear-gradient(180deg,transparent,#000 7%,#000 75%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,transparent,#000 7%,#000 75%,transparent 100%)}
+  .hero-photo img{mask-image:linear-gradient(180deg,#000 0%,#000 58%,transparent 98%);-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 58%,transparent 98%)}
+  .hero-photo:after{background:linear-gradient(180deg,transparent 35%,#11110f24 52%,#11110fd4 78%,#11110f 100%)}
+  .hero-type{font-size:150px;letter-spacing:-.09em}
+  .diagnostic-loop{padding:56px 0 40px}
+  .diagnostic-heading{padding-top:0}.diagnostic-heading>p:last-child{margin-top:22px}
+  .diagnostic-cinema{inset:auto;width:100%;height:285px;margin:18px auto 30px}
+  .diagnostic-cinema img{object-fit:cover;object-position:center 72%;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+  .diagnostic-bottom.wrap{inset:auto;width:calc(100% - 16px)}
+  .diagnostic-scroll{left:3%;top:18%;height:65%}
+}
+@media(max-width:360px){.diagnostic-cinema{height:260px}.diagnostic-heading{padding-top:0}}
+@media(prefers-reduced-motion:reduce){.diagnostic-scroll>span{transform:scaleY(1)}}
