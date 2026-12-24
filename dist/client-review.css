@@ -32,16 +32,17 @@
   .hero-photo{mask-image:linear-gradient(180deg,transparent,#000 7%,#000 75%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,transparent,#000 7%,#000 75%,transparent 100%)}
   .hero-photo img{mask-image:linear-gradient(180deg,#000 0%,#000 58%,transparent 98%);-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 58%,transparent 98%)}
   .hero-photo:after{background:linear-gradient(180deg,transparent 35%,#11110f24 52%,#11110fd4 78%,#11110f 100%)}
-  .diagnostic-loop{--cycle:10s;min-height:810px;padding:0}
-  .diagnostic-heading{padding-top:56px}.diagnostic-heading>p:last-child{margin-top:22px}
-  .diagnostic-cinema{inset:300px -20% auto;width:auto;height:350px;margin:0}
-  .diagnostic-cinema img{object-fit:contain;object-position:center;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 82%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 12%,#000 82%,transparent)}
+  .diagnostic-loop{--cycle:10s;display:flex;flex-direction:column;min-height:0;padding:0 0 24px}
+  .diagnostic-heading{order:0;padding-top:44px}.diagnostic-heading>p:last-child{margin-top:20px}
+  .diagnostic-cinema{order:1;position:relative;inset:auto;flex:0 0 auto;width:140%;height:300px;margin:-80px -20% 0;mix-blend-mode:lighten;mask-image:linear-gradient(180deg,transparent,#0006 16%,#000 34%,#000 66%,#0008 83%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#0006 16%,#000 34%,#000 66%,#0008 83%,transparent)}
+  .diagnostic-cinema img{object-fit:contain;object-position:center;mask-image:none;-webkit-mask-image:none}
+  .diagnostic-loop:before,.diagnostic-loop:after{display:none}
   .diagnostic-exposure{filter:brightness(1.45) saturate(1.1)}
   .diagnostic-light{top:30%;height:65%;width:18%;animation-name:diagnostic-light-phone;mix-blend-mode:screen}
   .diagnostic-light i{box-shadow:0 0 18px 3px #F1661F44}
-  .diagnostic-bottom.wrap{inset:auto 0 28px;width:calc(100% - 16px)}
-  .diagnostic-progress{margin-top:23px}
+  .diagnostic-bottom.wrap{order:2;position:relative;inset:auto;width:calc(100% - 16px);margin:-12px auto 0}
+  .diagnostic-progress{margin-top:18px}
 }
-@media(max-width:360px){.diagnostic-loop{min-height:790px}.diagnostic-cinema{top:305px;height:330px}.diagnostic-heading{padding-top:56px}}
+@media(max-width:360px){.diagnostic-loop{min-height:0}.diagnostic-cinema{inset:auto;height:280px;margin-top:-70px}.diagnostic-heading{padding-top:44px}}
 @keyframes diagnostic-light-phone{0%{transform:translateX(-110%);opacity:0}8%{opacity:.75}80%{transform:translateX(650%);opacity:.75}90%,100%{transform:translateX(650%);opacity:0}}
 @media(prefers-reduced-motion:reduce){.diagnostic-light{display:none}}
